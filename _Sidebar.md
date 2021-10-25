@@ -1,2 +1,4 @@
 # TechTrack Jody Lorist
-### [Functional Programming](https://github.com/jody29/TechTrack/wiki/Functional-Programming)
+### :loop: [Functional Programming](https://github.com/jody29/TechTrack/wiki/Functional-Programming)
+### :bar_chart: [Frontend Data](https://github.com/jody29/TechTrack/wiki/Frontend-Data)
+### :computer:  
