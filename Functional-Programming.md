@@ -12,3 +12,21 @@ for(var i = 0; i < test.length; i++) {
 ```
 Het resultaat die ik in de console kreeg is hier onder te zien. <br/> <br/>
 <img width="334" alt="Schermafbeelding 2021-10-25 om 23 54 55" src="https://user-images.githubusercontent.com/66092262/138776580-521be40b-9f5f-4018-befc-096308f534fb.png">
+
+### Dag 2 (26-10-2021)
+Vandaag ben ik feedback gaan vragen naar mijn stuk code bij mede studenten. Hier kwam ik erachter dat wat ik deed veel makkelijker kan door middel van fetch. Daarom ben ik nu mijn JSON dataset gaan ophalen met een fetch functie. Vervolgens heb ik deze data omgezet naar een string en ook alles omgezet naar lower case. Alle resultaten push ik vervolgens ook naar een array. De resultaten in de array heb ik daarna ook nog alfabetisch gesorteerd. Dit heb ik met het volgende stukje code gedaan.
+
+```js
+let huisdieren = []
+
+const test = fetch('./dataset.json')
+.then(results => results.json())
+.then(data => data.forEach(function(item, index, array) {
+    huisdieren.push(item['Wat is je favoriete soort huisdier?'].toString().toLowerCase())
+    huisdieren.sort()
+}))
+
+console.log(huisdieren)
+```
+
+Mijn doel voor morgen is dat ik de antwoorden kan controleren op spelling en hiermee de dataset goed kan opschonen. Ook wil ik kijken of ik de antwoorden op de webbrowser kan laten verschijnen.
