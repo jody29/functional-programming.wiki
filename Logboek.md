@@ -27,21 +27,6 @@ Ik liep vandaag vooral vast toen ik probeerde om alleen de values op een specifi
 ### Wat ga ik morgen doen?
 Morgen wil ik gaan kijken of ik ervoor kan zorgen dat de keys in de objecten aangepast kunnen worden van de gehele vraag naar gewoon een kort steekwoord. Hierdoor wordt het misschien een stuk overzichtelijker en makkelijker om dingen terug te vinden.
 
-```js
-let huisdieren = []
-
-const test = fetch('./dataset.json')
-.then(results => results.json())
-.then(data => data.forEach(function(item, index, array) {
-    huisdieren.push(item['Wat is je favoriete soort huisdier?'].toString().toLowerCase())
-    huisdieren.sort()
-}))
-
-console.log(huisdieren)
-```
-
-Mijn doel voor morgen is dat ik de antwoorden kan controleren op spelling en hiermee de dataset goed kan opschonen. Ook wil ik kijken of ik de antwoorden op de webbrowser kan laten verschijnen.
-
 ## 📅 Dag 3 (27-10-2021)
 ### Wat heb ik gedaan?
 * feedback gevraagd bij mede-studenten
@@ -53,3 +38,28 @@ Vandaag had ik vooral moeite met het aanpassen van de keys in de objecten. Ik da
 
 ### Wat ga ik morgen doen?
 Ik denk dat ik me nu gewoon vooral ga focussen om meer functional programming toe te passen. Ook wil ik me meer gaan focussen om gewoon de data op te schonen. Ook ga ik kijken bij andere support groups. Ik wil namelijk graag weten hoe ver anderen zijn en wat ik eventueel nog meer zou kunnen doen.
+
+## 📅 Dag 4 (28-10-2021)
+### Wat heb ik gedaan?
+* feedback gevraagd bij mede-studenten
+* verschillende opschoon functies geschreven
+* functional programming toegepast
+* if statements aangepast naar ternary operators
+* gekeken of ik de data al kan renderen in de browser
+
+### Waar liep ik tegen aan?
+Ik liep vandaag eigenlijk nergens echt tegen aan. Pas aan het einde van de dag toen ik de data wilde gaan renderen in de browser kreeg ik de eerste problemen. 
+
+### Wat ga ik morgen doen?
+Morgen wil ik er voor zorgen dat ik data kan renderen in de browser. Ook wil ik gaan kijken of ik dit met d3 kan gaan doen. Het lijkt me leuk om hiermee te gaan experimenteren.
+
+## 📅 Dag 5 (29-10-2021)
+### Wat heb ik gedaan?
+* feedback gevraagd bij mede-studenten
+* geprobeerde om door middel van d3 de data te renderen in de browser
+
+### Waar liep ik tegen aan?
+Vandaag heb ik geprobeerd om met d3 de data te renderen in de browser. Hier had ik best wel moeite mee en dit wilde ook gewoon niet lukken. Het lukte me wel om de svg aan te maken, maar het lukte gewoon niet om de data erin te zetten.
+
+### Wat ga ik volgende week doen?
+Volgende week wil ik vooral afwachten wat er in het college wordt verteld en hoop dat ik dan de d3 aan de praat krijg.
