@@ -63,3 +63,15 @@ Vandaag heb ik geprobeerd om met d3 de data te renderen in de browser. Hier had 
 
 ### Wat ga ik volgende week doen?
 Volgende week wil ik vooral afwachten wat er in het college wordt verteld en hoop dat ik dan de d3 aan de praat krijg.
+
+## 📅 Dag 6 (01-11-2021)
+### Wat heb ik gedaan?
+* college over documentatie gevolgd
+* API fetchen
+* API data op browser renderen
+
+### Waar liep ik tegen aan?
+Vandaag liep ik nergens echt tegen aan. Alles verliep wat dat betreft wel soepel voor mij
+
+### Wat ga ik volgende week doen?
+Morgen wil ik ervoor zorgen dat ik al mijn functies in een module kan zetten. Ook wil ik de oogkleuren kunnen omzetten naar hex code. Dit wil ik vervolgens gaan renderen.
