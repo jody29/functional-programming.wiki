@@ -64,8 +64,11 @@ Object.keys(v).forEach((key) => {
 function changeKey(oldKey, newKey, v) {
     Object.assign(v, {[newKey]: v[oldKey].toString().toLowerCase()})
     delete v[oldKey]
-    console.log(v)
+    return v
 }
 ```
+
+Na wat feedback van mede-studenten kreeg ik vooral mee dat dit nog wel iets korter geschreven kan worden. Daarom heb ik een functie geschreven die 3 parameters opneemt, namelijk een: obj, oldKey en newKey. Nu zet ik voor de object.assign al de delete. 
+
 
 
