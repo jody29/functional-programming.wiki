@@ -73,5 +73,19 @@ Volgende week wil ik vooral afwachten wat er in het college wordt verteld en hoo
 ### Waar liep ik tegen aan?
 Vandaag liep ik nergens echt tegen aan. Alles verliep wat dat betreft wel soepel voor mij
 
-### Wat ga ik volgende week doen?
+### Wat ga ik morgen doen?
 Morgen wil ik ervoor zorgen dat ik al mijn functies in een module kan zetten. Ook wil ik de oogkleuren kunnen omzetten naar hex code. Dit wil ik vervolgens gaan renderen.
+
+## 📅 Dag 7 (02-11-2021)
+### Wat heb ik gedaan?
+* college over api & async van Joost Faber gevolgd
+* van alle functies een module gemaakt
+* kleuren omgezet naar hexcode
+* windrichting omgezet naar pijlen
+* oogkleuren en windrichtingen van studenten gerenderd
+
+### Waar liep ik tegen aan?
+Vandaag liep ik in het begin van de dag tegen het probleem dat de modules die ik van code had gemaakt, niet werden gevonden. Uiteindelijk door hulp van Robert en Jort is het me uiteindelijk wel gelukt. Het bleek dus dat er achter de hele filepath nog .js moest staan.
+
+### Wat ga ik morgen doen?
+Morgen zal ik niet aanwezig zijn, daarom wil ik donderdag extra hard door gaan werken. Mijn doel is om ook deze dag nog in de avond al een groot stuk van mijn wiki af te maken. Donderdag wil ik voor 13.00 mijn wiki volledig af hebben, zodat ik hier nog eventuele feedback op kan krijgen voordat ik het oplever.
