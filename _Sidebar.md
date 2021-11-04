@@ -6,6 +6,7 @@
 ## 📋 Survey Data Cleaning
 * [Data binnenhalen](https://github.com/jody29/TechTrack/wiki/Data-binnenhalen)
 * [Data opschonen](https://github.com/jody29/TechTrack/wiki/Data-opschonen)
+* [Data renderen](https://github.com/jody29/functional-programming/wiki/Data-renderen)
 
 ## 📝 Documentatie
 * [Functional Programming]()
