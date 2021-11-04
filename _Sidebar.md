@@ -13,6 +13,6 @@
 
 ## 📈 Evaluatie
 * [Evaluatie]()
-* [Rubric]()
+* [Rubric](https://github.com/jody29/functional-programming/wiki/Rubric)
 
 
