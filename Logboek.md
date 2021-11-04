@@ -89,3 +89,16 @@ Vandaag liep ik in het begin van de dag tegen het probleem dat de modules die ik
 
 ### Wat ga ik morgen doen?
 Morgen zal ik niet aanwezig zijn, daarom wil ik donderdag extra hard door gaan werken. Mijn doel is om ook deze dag nog in de avond al een groot stuk van mijn wiki af te maken. Donderdag wil ik voor 13.00 mijn wiki volledig af hebben, zodat ik hier nog eventuele feedback op kan krijgen voordat ik het oplever.
+
+## 📅 Dag 8 (03-11-2021)
+Niet aanwezig
+
+## 📅 Dag 9 (04-11-2021)
+### Wat heb ik gedaan?
+* readme en wiki afgemaakt
+
+### Waar liep ik tegen aan?
+Vandaag liep ik nergens tegen aan.
+
+### Wat ga ik morgen doen?
+Vandaag is de oplevering, daarom heb ik morgen mijn mondeling.
