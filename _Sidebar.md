@@ -12,7 +12,6 @@
 * [Functional Programming]()
 
 ## 📈 Evaluatie
-* [Evaluatie]()
 * [Rubric](https://github.com/jody29/functional-programming/wiki/Rubric)
 
 
