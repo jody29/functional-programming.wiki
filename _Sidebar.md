@@ -1,4 +1,4 @@
-# Inhoudsopgaven
+## 🏠 [Home]()
 
 ## 🗓 Proces
 * [Logboek](https://github.com/jody29/TechTrack/wiki/Logboek)
