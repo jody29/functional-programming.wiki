@@ -34,3 +34,6 @@ Functional Programming is een programmeer pattern waarin alles wordt verbonden o
 * Herhaling in plaats van loops kan soms moeilijk zijn.
 * Pure functies schrijven is makkelijk, maar om ze te combineren is lastig.
 * Het kan de uitvoering van de code vertragen.
+
+## Bronnen
+GeeksforGeeks. (2021, 31 augustus). Functional Programming Paradigm. Geraadpleegd op 4 november 2021, van https://www.geeksforgeeks.org/functional-programming-paradigm/
