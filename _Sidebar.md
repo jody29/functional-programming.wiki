@@ -9,7 +9,7 @@
 * [Data renderen](https://github.com/jody29/functional-programming/wiki/Data-renderen)
 
 ## 📝 Documentatie
-* [Functional Programming]()
+* [Functional Programming](https://github.com/jody29/functional-programming/wiki/Functional-Programming)
 
 ## 📈 Evaluatie
 * [Rubric](https://github.com/jody29/functional-programming/wiki/Rubric)
