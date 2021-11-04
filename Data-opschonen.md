@@ -115,11 +115,8 @@ function colorToHex(data, key) { // this function has the data object and a key 
     data.map(obj => { // loops through the data objects
         let word = obj[key] // defining the color word
         colors.map(item => { // loops through the color array, each color has his own item
-            if (item.color === word) { // checks if color name is equal to word
-                return obj[key] = item.hex // if this is true, return the hexcode of the color
-            } else {
-                return {[key]: obj[key]} // if not true, return the color name
-            }
+            return item.color === word ? obj[key] = item.hex : {[key]: obj[key]} // checks if color name is equal to word
+                 // if this is true, return the hexcode of the color, if not true, return the color name
         })
     })
 }
@@ -133,11 +130,7 @@ function directionToEmoji(data, key) {
     data.map(obj => {
         let word = obj[key]
         directions.map(item => {
-            if (item.direction === word) {
-                return obj[key] = item.emoji
-            } else {
-                return {[key]: obj[key]}
-            }
+            return item.direction === word ? obj[key] = item.emoji : {[key]: obj[key]}
         })
     })
 }
