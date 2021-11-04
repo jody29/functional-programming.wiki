@@ -5,7 +5,7 @@ Functional Programming is een programmeer pattern waarin alles wordt verbonden o
 
 ## Pure functies
 * Pure functies produceren altijd dezelfde output
-* Hebben geen side-effects zoals aanpassen va lokale/globale variabelen
+* Hebben geen side-effects, zoals aanpassen van lokale/globale variabelen
 * Enigste resultaat is de waarde die in de return staat.
 
 ## Recursion (=Herhaling)
@@ -34,6 +34,32 @@ Functional Programming is een programmeer pattern waarin alles wordt verbonden o
 * Herhaling in plaats van loops kan soms moeilijk zijn.
 * Pure functies schrijven is makkelijk, maar om ze te combineren is lastig.
 * Het kan de uitvoering van de code vertragen.
+
+## Hoe heb ik dit zelf toegepast?
+Ik heb in mijn eigen project alle functies parameters meegegeven. Hierdoor kan ik deze functies later oproepen en arguments meegeven. Het variabel 'word' kan nu niet buiten de functie aangepast worden. Ook heeft de functie maar 1 return value.
+```js
+function directionToEmoji(data, key) {
+    data.map(obj => {
+        let word = obj[key]
+        directions.map(item => {
+            return item.direction === word ? obj[key] = item.emoji : {[key]: obj[key]}
+        })
+    })
+}
+```
+Ook heb ik alle functies in modules gezet. Zo kan ik al deze modules zo importeren en vervolgens de functies oproepen.
+
+```js
+import changeKey from './change-key.js'
+import removeCaps from './filters/remove-caps.js'
+import removeQuestionMark from './filters/remove-question.js'
+import removeStripes from './filters/remove-stripes.js'
+import checkIfEmpty from './filters/check-empty.js'
+import colorToHex from './filters/color-to-hex.js'
+import renderData from './filters/render-data.js'
+import directionToEmoji from './filters/direction-to-emoji.js'
+import removeSpace from './filters/remove-space.js'
+```
 
 ## Bronnen
 GeeksforGeeks. (2021, 31 augustus). Functional Programming Paradigm. Geraadpleegd op 4 november 2021, van https://www.geeksforgeeks.org/functional-programming-paradigm/
