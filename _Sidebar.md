@@ -1,4 +1,4 @@
-## 🏠 [Home]()
+## 🏠 [Home](https://github.com/jody29/functional-programming/wiki)
 
 ## 🗓 Proces
 * [Logboek](https://github.com/jody29/TechTrack/wiki/Logboek)
