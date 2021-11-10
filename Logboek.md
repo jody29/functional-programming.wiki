@@ -1,43 +1,40 @@
-## 📅 Dag 1 (25-10-2021)
+## 📅 Dag 1 (08-11-2021)
 ### Wat heb ik gedaan?
-* kennis gemaakt met de docenten en mede-studenten.
-* ingedeeld in een support group
-* enquete voor dataset ingevuld
-* repo aangemaakt
-* dataset opgehaald
-* values van dataset loggen in de console
+* college over SVG gevolgd
+* beetje uitgeprobeerd met SVG's maken in HTML
+* bedenken wat voor visualisatie ik zou willen maken van mijn dataset
 
 ### Waar liep ik tegen aan?
-Tot zover liep ik nog nergens echt tegen aan. Enigste minpuntje is vooral dat ik niet echt concreet weet wat nou van ons verwacht gaat worden, maar dit komen we waarschijnlijk later wel te weten. Vandaag was volgens mij vooral beetje uitproberen.
+Ik liep eigenlijk nergens echt tegen aan vandaag. Wat dat betreft ging SVG mij best gemakkelijk af.
 
 ### Wat ga ik morgen doen?
-Morgen wil ik vooral verder gaan puzzelen met de dataset en kijken of ik de dataset kan gaan filteren op bepaalde dingen of kan sorteren op bijvoorbeeld alfabetische volgorde.
+Ik weet nog niet wat ik morgen wil gaan doen. Morgen krijgen we een college over d3.js en van daaruit kan ik gaan kijken wat ik ga doen.
 
-## 📅 Dag 2 (26-10-2021)
+## 📅 Dag 2 (09-11-2021)
 ### Wat heb ik gedaan?
-* feedback gevraagd bij mede-studenten
-* data ophalen met fetch functie
-* data values omzetten naar een string en lower case.
-* values in een array zetten.
-* values in array alfabetisch gesorteerd.
+* college gevolgd over d3
+* documentatie van d3 lezen
+* d3 tutorial volgen
+* uitproberen met d3
 
 ### Waar liep ik tegen aan?
-Ik liep vandaag vooral vast toen ik probeerde om alleen de values op een specifieke vraag te krijgen. Dit was echt wel een tijdje trial and error en heel veel stack overflow pagina's bekijken. Uiteindelijk na heel veel verschillende dingen te proberen is het me wel gelukt.
+Vandaag was wel wat lastiger voor mij. Vooral omdat ik niet echt wist wat ik wilde gaan visualiseren. Ook wist ik nog niet echt welke dataset ik nou eigenlijk wilde gaan gebruiken. Ik was van plan om de dataset van de survey te gebruiken, maar hiermee kon ik gewoon niet zo veel. Ook had ik wel moeite met de d3 tutorial.
 
 ### Wat ga ik morgen doen?
-Morgen wil ik gaan kijken of ik ervoor kan zorgen dat de keys in de objecten aangepast kunnen worden van de gehele vraag naar gewoon een kort steekwoord. Hierdoor wordt het misschien een stuk overzichtelijker en makkelijker om dingen terug te vinden.
+Morgen ga ik proberen een barchart te kunnen maken in d3. Als dit lukt dan kijk ik verder wat ik kan doen om mezelf uit te dagen.
 
-## 📅 Dag 3 (27-10-2021)
+## 📅 Dag 3 (10-11-2021)
 ### Wat heb ik gedaan?
-* feedback gevraagd bij mede-studenten
-* keys van de objecten aangepast
-* veel stack overflow bekeken
+* college gevolgd
+* veel uitproberen met d3
+* geschikte dataset gevonden
+* barchart vanuit dataset gemaakt
 
 ### Waar liep ik tegen aan?
-Vandaag had ik vooral moeite met het aanpassen van de keys in de objecten. Ik dacht op een gegeven moment dat ik het wel had, maar dit bleek dus niet zo te zijn. Na heel veel stack overflow en verschillende inputs van mede-studenten uit mijn support group is het me soort van gelukt om de keys in het object aan te passen. Ben er dus nog niet helemaal 100% zeker van. Ook vond ik het erg onhandig dat er vanaf 12.45 geen docenten meer aanwezig waren, waardoor ik niet makkelijk iets kon vragen als ik ergens mee vast zit. Het was voor mij ook erg onduidelijk of ik nou erg vooruit loop, op schema loop of juist achter loop.
+Vandaag had ik vooral moeite met het vinden van een geschikte dataset. Uiteindelijk is dit wel gelukt en vanaf toen ging het eigenlijk best lekker voor mij.
 
 ### Wat ga ik morgen doen?
-Ik denk dat ik me nu gewoon vooral ga focussen om meer functional programming toe te passen. Ook wil ik me meer gaan focussen om gewoon de data op te schonen. Ook ga ik kijken bij andere support groups. Ik wil namelijk graag weten hoe ver anderen zijn en wat ik eventueel nog meer zou kunnen doen.
+Morgen wil ik gaan kijken of ik een wat geavanceerde datavisualisatie kan gaan maken met d3. Ik wil bijvoorbeeld gaan kijken of ik een kaart kan gaan renderen met d3. Ik wil dat alle vaccinatie graden per gemeenten op de kaart worden getoond.
 
 ## 📅 Dag 4 (28-10-2021)
 ### Wat heb ik gedaan?
